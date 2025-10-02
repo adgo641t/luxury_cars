@@ -14,6 +14,7 @@
         background: url("lb.jpg")
           no-repeat center/cover;
         position: relative;
+         animation: fadeIn 1.5s ease-in forwards;
       }
       header::before {
         content: "";
@@ -111,3 +112,7 @@
         border-top: 1px solid #222;
         text-align: center;
       }
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
