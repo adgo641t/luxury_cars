@@ -1,5 +1,6 @@
  body {
-        margin: 0;
+        margin: auto;
+        width: auto;
         font-family: Arial, sans-serif;
         background: #000;
         color: #fff;
@@ -91,7 +92,6 @@
       }
       .img-brnd {
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        padding: 2rem;
         width: 300px;
 
       }
